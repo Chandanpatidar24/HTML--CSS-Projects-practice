@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* prevents overflow issues */
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+  background-color: antiquewhite;
+  line-height: 1.6;
+}
+
+
+
+header {
+
+    background: aliceblue;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+main {
+    background-color: aliceblue;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 1000px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+main >h1 {
+    margin-bottom: 15px;
+    font-size: 3em;
+    text-align: start;
+}
+
+h1 , p , ul ,ol,li ,table {
+  margin-left: 30px;
+}
+.p{
+    font-size: 18px;
+    line-height: 1.6em;
+}
+
+.pT {
+    margin: 10px;
+    padding: 10px;
+    background:rgba(216, 112, 147, 0.225);
+    border-radius: 5px;
+    font-size:15px;
+    line-height: 2.5em;
+
+}
+
+.img{
+    max-width: 100%;
+    margin:20px auto;
+    border-radius:5%;
+    overflow: hidden;
+    display:flex;
+    justify-content:center;
+}
+
+.img img{
+    width:100%;
+    height:auto;
+    object-fit:cover;
+   border-radius:5%;
+   display: block;
+}
+
+.ingredients >h1{
+    color: rgb(218, 104, 104);
+    margin-top:30px;
+}
+
+
+.ingredients > ul >li {
+    padding: 6px;
+}
+
+
+.Instructions {
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.line {
+    max-width: 90%;
+    border : none;
+    border-top: 1px solid #ccc;
+    margin:20px auto;
+
+}
+
+.nutrition table {
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.nutrition th  , .nutrition td{
+    padding: 8px;
+    border: 1px solid ;
+} 
+
+@media (max-width:600px) {
+
+    header {
+        font-size: 2em;
+    }
+
+    main {
+        margin: 30px;
+        padding: 10px;
+    }
+
+    main >h1 {
+        font-size: 1.5em;
+    }
+    
+    p {
+        font-size: 1.5em;
+    }
+    
+}
+    @media (max-width: 460px) {
+        header {
+            font-size: 1.5em;
+        }
+        
+
+        .img{
+            max-width: 90%;
+        }
+
+        main >h1{
+            font-size: 1.5em ;
+        }
+
+        h1,p,ul,ol,li,table {
+            margin-left: 10px;
+        }
+
+        .nutrition table{
+            width: 100%;
+            font-size: 14px;
+        }
+
+    }
+
+

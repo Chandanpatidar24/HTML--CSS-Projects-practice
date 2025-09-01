@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  background-image: url(https://static.vecteezy.com/system/resources/previews/026/132/901/non_2x/web-page-background-image-light-gradient-with-subtle-linear-pattern-free-vector.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: aliceblue;
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+/* Main takes available space to push footer down */
+main {
+  flex: 1;
+  text-align: center;
+}
+
+/* Form Styling */
+form {
+  background: transparent;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+  border: 2px solid;
+  backdrop-filter: blur(6px);
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #000;
+  box-sizing: border-box;
+  font-size: 1em;
+  background: transparent;
+  transition: 0.3s;
+}
+
+input:hover {
+  background-color: rgba(255, 255, 255, 0.429);
+}
+
+button {
+  padding: 10px 20px;
+  margin: 15px;
+  border: none;
+  border-radius: 5%;
+  cursor: pointer;
+  background: #4CAF50;
+  color: white;
+  font-size: 1.1em;
+  transition: 0.3s;
+}
+
+.sumbit {
+  background: #5dce62;
+  color: black;
+}
+
+.sumbit:hover {
+  background-color: rgba(165, 244, 68, 0.825);
+}
+
+.reset {
+  background-color: rgba(230, 10, 10, 0.66);
+}
+
+.reset:hover {
+  background-color: rgb(230, 10, 10);
+}
+
+/* Navbar */
+nav {
+  padding: 15px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #222;
+  color: white;
+}
+
+nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-right: 150px;
+}
+
+nav .logo img {
+  height: 50px;
+  width: 50px;
+  border-radius: 60%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #e8e1e1;
+  transition: width 0.4s ease;
+}
+
+.nav-links a:hover {
+  color: #5db6ea;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive Navbar */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 10px;
+  }
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto; /* ensures footer sticks to bottom */
+}
+
+.social-links a {
+  color: #00aaff;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-text {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
